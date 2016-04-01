@@ -4,12 +4,12 @@ If you use direct connected PWM LEDs (WS281X): Just use the install script with 
 wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh
 sudo sh ./install_hyperion.sh WS281X
 ```
-If you use direct connected SPI LEDs (WS2801, APA102, LPDXXXX, ...: Just use the install script with the following command
+If you use direct connected SPI LEDs (WS2801, APA102, LPDXXXX, ...): Just use the install script with the following command
 ```
 wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh
 sudo sh ./install_hyperion.sh
 ```
-If you use USB connected devices (Arduino, ...: Just use the install script with the following command
+If you use USB connected devices (Arduino, ...): Just use the install script with the following command
 ```
 wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh
 sudo sh ./install_hyperion.sh USB
