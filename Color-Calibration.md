@@ -93,7 +93,7 @@ After we have the led strip gamma corrected and white leveled we can adjust the 
 [blue (0000FF)](https://raw.githubusercontent.com/AEtHeLsYn/hyperion/master/doc/calibration/RGB/blue_0000FF.png)  
 [cyan (00FFFF)](https://raw.githubusercontent.com/AEtHeLsYn/hyperion/master/doc/calibration/RGB/cyan_00FFFF.png)  
 [magenta (FF00FF)](https://raw.githubusercontent.com/AEtHeLsYn/hyperion/master/doc/calibration/RGB/magenta_FF00FF.png)  
-[yellow (FFFF00)](https://raw.githubusercontent.com/AEtHeLsYn/hyperion/master/doc/calibration/RGB/magenta_FFFF00.png)  
+[yellow (FFFF00)](https://raw.githubusercontent.com/AEtHeLsYn/hyperion/master/doc/calibration/RGB/yellow_FFFF00.png)  
 
 What we should do here? Well, adjust LED channels using the same part of the configuration that we used at the beginning:
 
