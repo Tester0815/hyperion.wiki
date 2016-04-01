@@ -1,7 +1,7 @@
 To achieve a 'perfect' color we should follow these steps: 
 
 ####Step 1. Whitelevel
- The led strips channels dont have always the same perceived amount of color, that's why when we see a white image the leds are a bit reddish, greenish or blueish. To correct that behaviour, we need to limit the output or one or two channels so we perceive a perfect white. 
+ The led strips channels dont have always the same perceived amount of color, that's why when we see a white image the leds are a bit reddish, greenish or bluish. To correct that behaviour, we need to limit the output or one or two channels so we perceive a perfect white. 
 To do that, here is a full white image pattern that we can use:
 
  [White PNG](https://raw.githubusercontent.com/AEtHeLsYn/hyperion/master/doc/calibration/Gamma/FFFFFF.png)
