@@ -137,7 +137,7 @@ At this point, we will have the led strip almost calibrated. Just to be sure, ch
 
 ####Step 4. Color transform (optional)
 
-You can perform some color transformations by increasing the luminance (the amount of "global white") and saturation (the amount of "global color". Also, you can set the color channel threshold. By setting a threshold what you are doing is deleting the color info of the lowest color values. So, if you set a threshold of 0.1000 on red channel, every red channel value between 0 and 25 (255*0.1) will be zeroed. 
+You can perform some color transformations by increasing the luminance (the amount of "global white") and saturation (the amount of "global color"). Also, you can set the color channel threshold. By setting a threshold what you are doing is deleting the color info of the lowest color values. So, if you set a threshold of 0.1000 on red channel, every red channel value between 0 and 25 (255*0.1) will be zeroed. 
 You can set the configuration values by modifying this part of the config file: 
 
 ```
