@@ -31,7 +31,7 @@ so you can choose all available colors
 effect_off turns all effects off ;-)
 
 
-if you want to use a relay to switch the ambilight power supply please ad this lines to autostart.sh:
+if you want to use a relay to switch the ambilight power supply please add this lines to autostart.sh:
 echo "X" > /sys/class/gpio/export
 
 echo "out" > /sys/class/gpio/gpioX/direction
