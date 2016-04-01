@@ -9,6 +9,7 @@
 [Hardware](wiki/hardware)  
 [Installation](wiki/installation)  
 [Configuration](wiki/configuration)  
+[Color calibration](wiki/Color-Calibration)  
 [Effect development](wiki/effect-development)  
 [Software architecture](wiki/software-architecture)  
 [License](wiki/license)
