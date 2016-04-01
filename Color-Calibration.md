@@ -75,12 +75,16 @@ So, now we have a pure white and we have to adjust LED gamma levels. A good star
 		],
 ```
 
-As you can see there is the same amount of gamma calibration for each channel, but as we explained before the channels don't behave the same way, so gamma correction will not be the same for each channel. To help us with gamma calibration here are four more images: 
+As you can see there is the same amount of gamma calibration for each channel, but as we explained before the channels don't behave the same way, so gamma correction will not be the same for each channel. To help us with gamma calibration here are eight more images: 
 
 [Black](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/000000.png)  
 [Grey (3F3F3F)](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/3F3F3F.png)  
 [Grey (7F7F7F)](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/7F7F7F.png)  
 [Grey (BFBFBF)](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/BFBFBF.png)  
+[Horizontal Gradient 1](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/HGradient_1.png)  
+[Horizontal Gradient 2](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/HGradient_2.png)  
+[Vertical Gradient 1](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/VGradient_1.png)  
+[Vertical Gradient 2](https://github.com/AEtHeLsYn/hyperion/raw/master/doc/calibration/Gamma/VGradient_2.png)  
 
 What you have to do is, by using these images, adjust gamma levels of each channel until you have the same perceived amount of each channel. For example, if your Grey (3F3F3F) is a bit reddish it means that we have to _increase_ red gamma to reduce the amount of red (the more gamma, the less amount of color). When you have all the images with colors calibrated we can go to the next step.
 
