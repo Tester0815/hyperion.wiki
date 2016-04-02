@@ -59,17 +59,17 @@ So, now we have a pure white and we have to adjust LED gamma levels. A good star
 				"red" :
 				{
 					"threshold"  : 0.0000,
-					"gamma"      : 2.5000,
+					"gamma"      : 2.5000
 				},
 				"green" :
 				{
 					"threshold"  : 0.0000,
-					"gamma"      : 2.5000,
+					"gamma"      : 2.5000
 				},
 				"blue" :
 				{
 					"threshold"  : 0.0000,
-					"gamma"      : 2.5000,
+					"gamma"      : 2.5000
 				}
 			}
 		],
