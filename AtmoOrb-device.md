@@ -26,6 +26,9 @@ Generally you would only need to change the OrbIds and keep the rest default, he
 
 https://gist.github.com/RickDB/dfbb39c16a556ffe591b
 
+The skipSmoothingDiff setting allows for faster transitions when the minimal color difference is defined (0-255), for instance if you go from full white to black it can clear smoothing right away for instant color change however this is only used when Orbs smoothing is enabled (useOrbSmoothing = true).
+Make sure that if you set useOrbSmoothing to true that you don't enable Hyperion smoothing as that will result in double smoothing (extra delays)
+
 Graphical configuration is possible with HyperCon.
 
 ## Multi zone configuration
