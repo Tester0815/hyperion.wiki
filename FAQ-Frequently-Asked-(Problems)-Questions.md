@@ -9,5 +9,5 @@ In Kodi navigate ->System->Services->Remote control
 Enable "Allow remote control by programs on this system"
 and "Allow remote control by programs on other systems" (you need both, even on the same machine)
 
-### 3. Kodi Check: Is it possible to connect to another Kodi at the network?
+### 3. Kodi Check: Is it possible to connect to another Kodi at the same network?
 Yes, you could use your Kodi on Windows/MAC/Linux and another Pi too. Make sure the remote options are enbaled 
