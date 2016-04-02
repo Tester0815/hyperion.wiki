@@ -11,3 +11,6 @@ and "Allow remote control by programs on other systems" (you need both, even on 
 
 ### 3. Kodi Check: Is it possible to connect to another Kodi at the same network?
 Yes, you could use your Kodi on Windows/MAC/Linux and another Pi too. Make sure the remote options are enbaled 
+
+### 4. Kodi Addon: I use the official Kodi addon on an Android box/system but it won´t work or flicker!
+Disbale the hardware acceleration, it is not possible to include it! Please don´t ask!
