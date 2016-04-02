@@ -1,0 +1,11 @@
+### My LEDs start to light up, even when Hyperion is shutdown?
+We are not sure about the exact circumstances but the DATA wire collect signals maybe out of the air or through the shutdown pi. It is not possible to prevent that.
+Please make sure that you cut the power to your LEDs too, if you don´t use it!
+
+### Kodi Connection ERROR
+You have to configure your Kodi the right way - make sure the remote settings are enabled!
+
+In Kodi navigate ->System->Services->Remote control
+Enable "Allow remote control by programs on this system"
+and "Allow remote control by programs on other systems" (you need both, even on the same machine)
+
