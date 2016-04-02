@@ -1,13 +1,13 @@
-### Supported/Working platforms
+## Supported/Working platforms
 All listed systems and platforms are known as working
 
-# Hardware
+### Hardware
 Raspberry Pi 1/Zero/2/3 (all sub versions)
 32/64bit (no BSD/Windows)
 iMX6
 Wetek
 
-# Distributions
+### Distributions
 OpenELEC 5.X, 6.X
 OSMC (OSMC have problems with PWM LEDs directly connected, please check with another Distro!)
 LibreELEC (Use the installer that is integrated in LibreELEC, we will not include it in our install script)
