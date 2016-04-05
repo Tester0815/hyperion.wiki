@@ -7,7 +7,7 @@ Your hardware may be the fault
 We are not sure about the exact circumstances but the DATA wire collect signals maybe out of the air or through the shutdown pi. It is not possible to prevent that.
 Please make sure that you cut the power to your LEDs too, if you don´t use it!
 
-### 3. Kodi Connection ERROR
+### 3. Kodi settings won´t work / Kodi Connection ERROR
 You have to configure your Kodi the right way - make sure the remote settings are enabled!
 
 In Kodi navigate ->System->Services->Remote control
