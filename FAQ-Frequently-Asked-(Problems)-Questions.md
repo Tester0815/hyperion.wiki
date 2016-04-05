@@ -1,6 +1,7 @@
 ### 1. I use an external grabber (hdmi splitter/hdmi2av converter) and my leds do strange things?
 Before you open an issue, please check if it is working with the internal grabber
 -> Use OSMC/OpenELEC, install hyperion and start a movie and check if the internal grabbing behaves the same!
+Your hardware may be the fault
 
 We are not sure about the exact circumstances but the DATA wire collect signals maybe out of the air or through the shutdown pi. It is not possible to prevent that.
 Please make sure that you cut the power to your LEDs too, if you don´t use it!
