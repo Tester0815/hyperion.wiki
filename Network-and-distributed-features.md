@@ -1,8 +1,27 @@
 Hyperion now supports a number of options to communicate with LEDs over a network as well as more complex distributed multi-instance deployments
 
 ## Control Hyperion using the JSON interface
-See [Hyperion-remote](https://github.com/tvdzwan/hyperion/wiki/Android-remote) for more details.
-You can also open your own TCP connection to drive Hyperion.
+See [Hyperion-remote](https://github.com/tvdzwan/hyperion/wiki/Command-line-utility) for more details.
+
+You can also open your own TCP connection to drive Hyperion if you want to more efficiently integrate it in existing scripts.
+1) use hyperion-remote with --print. This will show you the json command it sends.
+In this case, setting the "value" to 0 which is just like turning the brightness down:
+```
+root@MediaPlayer:~# hyperion-remote --print -v 0
+hyperion-remote:
+        version   : master (penfold42-4c00ea2/3fbc03c-1458727954
+        build time: Mar 23 2016 21:16:58
+Connected to localhost:19444
+Set color transforms
+Command: {"command":"transform","transform":{"valueGain":0.0}}
+Reply: {"success":true}
+```
+You can then open a direct TCP connection to port 19444 and paste this command in:
+```
+root@MediaPlayer:~# nc localhost 19444
+{"command":"transform","transform":{"valueGain":0.0}}
+{"success":true}
+```
 
 ## Simulated LED device
 Don't have real LEDs yet ?
