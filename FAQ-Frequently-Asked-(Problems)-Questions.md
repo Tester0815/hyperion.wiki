@@ -7,15 +7,24 @@ Your hardware may be the fault
 We are not sure about the exact circumstances but the DATA wire collect signals maybe out of the air or through the shutdown pi. It is not possible to prevent that.
 Please make sure that you cut the power to your LEDs too, if you don´t use it!
 
-### 3. Kodi settings won´t work / Kodi Connection ERROR
+### 3. All colors are shifted (more/or less)
+Your HyperCon setting "1st LED offset" is not setting up properly, make sure LED zero is at the position where you input your DATA signals into the strip
+
+### 4. My colors are not shifted, but "red" seams to be "green" when i send "red" (or another/more combination(s)!)
+Your "RGB Byte Order" in HyperCon is not setting up properly, check with a R/G/B color which one(s) is(are) wrong and change your RGB order accordingly -> if you don´t understand what we mean just try out all settings and restart hyperion after each try.
+
+### 5. My colors are not shifted and my RGB Byte Order is right, but it is still something big wrong!
+Your "Direction" in HyperCon was not set properly, check that the direction of the TV simulation corresponds with your own construction at your TV. FRONT VIEW!
+
+### 6. Kodi settings won´t work / Kodi Connection ERROR
 You have to configure your Kodi the right way - make sure the remote settings are enabled!
 
 In Kodi navigate ->System->Services->Remote control
 enable "Allow remote control by programs on this system"
 and "Allow remote control by programs on other systems" (you need both, even on the same system)
 
-### 4. Kodi Check: Is it possible to connect to another Kodi at the same network to get the play state?
+### 7. Kodi Check: Is it possible to connect to another Kodi at the same network to get the play state?
 Yes, you could use your Kodi on Windows/MAC/Linux and another Pi too. Make sure the remote options are enabled 
 
-### 5. Kodi Addon: I use the official Kodi addon on an Android box/system but it won´t work or flicker!
+### 8. Kodi Addon: I use the official Kodi addon on an Android box/system but it won´t work or flicker!
 Disbale the hardware acceleration, it is not possible to include it! Please don´t ask!
