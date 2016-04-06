@@ -13,7 +13,7 @@ Your HyperCon setting "1st LED offset" is not setting up properly, make sure LED
 ### 4. My colors are not shifted, but "red" seams to be "green" when i send "red" (or another/more combination(s)!)
 Your "RGB Byte Order" in HyperCon is not setting up properly, check with a R/G/B color which one(s) is(are) wrong and change your RGB order accordingly -> if you don´t understand what we mean just try out all settings and restart hyperion after each try.
 
-### 5. My colors are not shifted and my RGB Byte Order is right, but it is still something big wrong!
+### 5. My RGB Byte Order is right but after checking 3 too, my colors are still shifted!
 Your "Direction" in HyperCon was not set properly, check that the direction of the TV simulation corresponds with your own construction at your TV. FRONT VIEW!
 
 ### 6. Kodi settings won´t work / Kodi Connection ERROR
