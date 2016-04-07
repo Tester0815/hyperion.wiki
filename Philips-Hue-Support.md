@@ -268,3 +268,6 @@ The following part shows a configuration file for two lights positioned left / r
 	"endOfJson" : "endOfJson"
 }
 ```
+![Philips Hue for Hypercon](https://cloud.githubusercontent.com/assets/16624176/14308474/07473388-fbf4-11e5-9c58-de2d87bba998.jpg)
+
+![Fine Tuning Hyperion Config Files for Hue](https://cloud.githubusercontent.com/assets/16624176/14327378/a46a38b2-fc4f-11e5-9410-4ea356a2c833.jpg)
