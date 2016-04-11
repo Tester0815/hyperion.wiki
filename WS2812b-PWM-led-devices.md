@@ -50,6 +50,8 @@ This simple wiring isn't guaranteed to work for everyone. The ws2812b specificat
 
 These drivers uses the same hardware (PWM channels) as the analog audio out of the RPi, they **can not** work at the same time since the share the same output data line!  If you don't direct the audio to the HDMI port or otherwise disable the analog audio, you'll get random nonsense on your LEDs.
 
+For a reason that hasn't been nailed down yet, if you use an OSMC or RetroPie image (straight Jessie and Jessie-Lite don't yet exhibit this behavior), then this driver will only work if the HDMI port is connected when the Pi boots.
+
 If you want to use a ws2812 without tying up a USB port you may want to consider a SPI to ws2812 converter.
 Arduino (atmega328) sketch here: https://github.com/penfold42/stuff/blob/master/WS2801_to_2812_josh.ino
 
