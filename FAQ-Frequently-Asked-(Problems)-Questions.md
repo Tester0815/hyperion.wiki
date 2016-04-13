@@ -1,3 +1,5 @@
+### 1 I have color differences between first and last LED
+Make sure you connected at the end of your strip the voltage (5V and GND) again with a (prefered) direct wire between power supply and led strip. We recommend to use a 1mm² cross section to prevent voltage drop under (100% brightness) white.
 ### 1. I use an external grabber (hdmi splitter/hdmi2av converter) and my leds do strange things?
 Before you open an issue, please check if it is working with the internal grabber
 -> Use OSMC/OpenELEC, install hyperion and start a movie and check if the internal grabbing behaves the same!
