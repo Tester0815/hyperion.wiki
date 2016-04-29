@@ -1,1 +1,0 @@
-see https://github.com/tvdzwan/hyperion/wiki/WS2812b-PWM-led-devices
