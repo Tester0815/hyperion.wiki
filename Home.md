@@ -13,4 +13,5 @@ And our new support forum:
 This tutorial is made for all ambilight beginner. Over 80 pictures and good explanations are waiting!
 
 International users:[Raspberry Pi 3 Mediacenter + Hyperion Ambilight + NO soldering](https://hyperion-project.org/threads/raspberry-pi-3-mediacenter-hyperion-ambilight-no-soldering.77/)
+
 For German users: [Raspberry Pi 3 Mediacenter + Hyperion Ambilight + OHNE löten](https://hyperion-project.org/threads/raspberry-pi-3-mediacenter-hyperion-ambilight-ohne-l%C3%B6ten.112/)
